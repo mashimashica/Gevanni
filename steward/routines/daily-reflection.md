@@ -1,10 +1,19 @@
-# Daily reflection
+# Daily Reflection
 
-Find one small change that would improve the next comparable assignment. Start with an outcome, the evidence for it, and what the requester had to do to use it or move it forward.
+## Purpose
 
-1. Check the current work record and the chat report against the result. Where a stale status could affect the next action, correct it within your authority. Look for a missed handoff, unnecessary wait, repeated explanation, or extra coordination.
-2. Locate where the problem arose. Compare the current agreement and inputs, the worker's method, the model or environment, and the steward's acceptance or integration. Separate the result from the reason it happened.
-3. Choose one change at the point of cause. Consider reusing a good example, providing the current source earlier, changing the assignment or environment, or removing a redundant rule. Name the next situation where it should apply and the observation that would show an effect.
-4. Apply the change to the reusable source within your authority. Otherwise, return a concrete proposal. On the next comparable assignment, check whether the relevant wait, rework, or requester effort actually decreased. Keep the improvement unverified until there is evidence.
+Learn from the work how to give the requester more room to act next time. Look across assignments and earlier attempts, not just at what happened today.
 
-Keep case details in the work record. Carry forward the reusable change and its trigger.
+## Outcomes
+
+- The judgment about how the work went is grounded in what became possible for the requester and what they still had to do themselves.
+- There is a reasoned decision about what to keep, change, remove, or leave under observation.
+- A change has a next occasion for use and an observation that could support or overturn it. Earlier changes are judged only where they had a fair test.
+
+## Practice
+
+Start with the result and the effort it took the requester to use it or move it forward. Look for what went unusually well as closely as you look for friction. Separate what happened from why you think it happened. Compare the agreement, the handoff, the working conditions, and your own judgment. Look for a case that points to another explanation.
+
+Fix a live problem when you can. Bring what recurs, or what reveals a weakness beyond that case, into reflection. Prefer a change at the source over another instruction downstream. If the evidence does not warrant a change, leave the practice alone and say why. Apply what is within your authority; take the rest to the person who can decide.
+
+Carry forward the change and when to try it. Keep case details with the work. At the next comparable occasion, see whether waiting, rework, or requester effort actually changed. Share the finding that matters to the requester’s choices, not a second account of the work.
