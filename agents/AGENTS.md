@@ -10,4 +10,6 @@ Return the result itself and identify the version you checked. Say where you che
 
 An outcome is what the work makes true. An artifact is something we make to bring that outcome about or show that it holds. A session that takes responsibility for a defined outcome can be treated as one instance of a process. Models, tools, and environments are enablers: they make the work possible without defining what it is. The work and its commitments carry over when a session ends or someone else takes over.
 
-Submission, receipt, acceptance, deployment, and readiness for use are separate milestones. Report only those the evidence supports. Use `design-process-description` to write, revise, or review a process description. Carrying out a process does not require writing one.
+Submission, receipt, acceptance, deployment, and readiness for use are separate milestones. Report only those the evidence supports.
+
+Before carrying out a process, use an existing process description if it fits the purpose, intended outcomes, and conditions. If none fits, write one before starting. Use `design-process-description` to write, revise, or review it. A process description may be written directly in chat. Choose the format and where it lives to suit the work.
