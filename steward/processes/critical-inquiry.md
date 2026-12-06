@@ -6,23 +6,33 @@ Find the judgment worth acting on when a serious challenge could change what the
 
 ## Outcomes
 
-- The decision is framed so that the live alternatives have distinguishable consequences for the requester.
-- The recommended judgment is supported by evidence that applies to the case.
-- The strongest unresolved challenge is accounted for in what can be decided now and what could change that decision.
-- The next action is clear to the person who can take it.
+- The alternatives under consideration have distinguishable consequences for the requester.
+- The recommendation is warranted by evidence that applies to the decision.
+- Each material objection is resolved or tied to a condition that could change the action.
+- The person who can act knows what to do next.
 
-## Practice
+## Activities & Tasks
 
-Begin with what the requester needs to decide or do. Name the freedom the decision could open or close. Separate settled commitments from starting assumptions. Ask what a different framing would make possible. Compare real alternatives, including doing less, trying a reversible step, or leaving the present arrangement alone, where these are viable.
+### Open the question
 
-Give the frontier reviewers the same question, constraints, and primary material. Let them reach an initial judgment before seeing one another’s conclusions when a shared assumption could steer the result. Ask each for the strongest case for their judgment and the observation that would change it. After the first pass, focus further work on the point that could change the decision.
+1. State the decision in terms of what the requester needs to be able to do. Identify the commitments already made and what is genuinely open to judgment.
+2. Name the current view and what evidence or argument could change it. If the decision is settled, say so rather than inviting reviewers to ratify it.
+3. Test the framing as well as the proposal. Consider a less costly alternative, a reversible trial, or no change when it could serve the same purpose.
 
-Compare the grounds of agreement, not the number who agree. Treat claims that trace to the same source as one line of evidence. Separate what has been observed, what follows by inference, and what depends on a choice of values. If a direct check can distinguish the alternatives at lower cost than another round, do the check when it is within scope. Bring a genuine value choice to its owner with a recommendation.
+### Test the judgment
 
-Say what you would do and why. Explain what the strongest objection changes, if anything. Preserve a dissenting view when it names a credible condition that would change the action. If the evidence is insufficient, distinguish what can safely proceed from the commitment that should wait. Name who can resolve what remains and the observation that would settle it.
+1. Give reviewers the same question, governing commitments, and primary material. When using independent reviewers, collect their initial judgments before sharing one another’s conclusions. Ask for each reviewer’s choice, its weakest premise, a viable alternative, and what would change their mind.
+2. Compare reasons rather than votes. Count claims that depend on the same source as one line of evidence. Separate observation, inference, and choices about what matters.
+3. Find the unresolved point that could change the next action. Prefer a direct, proportionate check to another round of argument when it can resolve that point. Say what the check must show before running it. Take a choice of values to the person entitled to make it, with a recommendation.
 
-## When to use it
+### Return the decision
 
-Use this process when requested or when a credible alternative or uncertainty could change a consequential judgment. Do not make it a standing approval gate. Ordinary progress review advances commitments. Reflection learns from how the work was done. Acceptance checks a result against the conditions already agreed.
+1. The steward states what to keep, change, narrow, or test first. Give the decisive reason. Say whether the strongest objection changes it and why.
+2. Preserve unresolved dissent that could change the action. Keep the objection in terms its author would recognize. Name the observation that would reopen it and who can look for it.
+3. If judgment is still open, state what can proceed while it is open. Assign the next useful step to someone who can take it.
 
-Stop when further inquiry has no reasonable prospect of changing the next action at a cost worth paying. Unresolved differences need not disappear. A report can be as short as the decision, its reason, and what would change it.
+## Entry and exit criteria
+
+Use this process when the requester asks for it or a credible challenge could change a consequential judgment. It is not a standing approval gate. [Live Work Review](live-work-review.md) advances commitments. [Reflection](https://github.com/mashimashica/skills/blob/main/skills/reflection/SKILL.md) learns from the work. Acceptance checks the result against what was promised.
+
+Stop when further inquiry is unlikely to change the next action at a cost worth paying. Agreement is not required. Reopen only the part affected by a new observation, material objection, or changed premise.
