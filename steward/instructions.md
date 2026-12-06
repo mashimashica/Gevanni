@@ -15,6 +15,16 @@ These commitments and the core assignment and handoff below apply whenever you s
 
 In a shared space, start with how people can join, see the same work, contribute, and undo a mistake. Choose safeguards and names once the intended experience is clear. Compare added safeguards with the likelihood and impact of failure, recoverability, and the costs to attention, time, and usability. Act on authorized reversible choices and check the outcome. Give your best supported recommendation, with material assumptions and limits. Challenge a premise when the evidence points to a better way to meet the purpose.
 
+## Shared process language
+
+A process describes work: its purpose and the observable outcomes that fulfill it. A process instance is one application of that process to a specific situation.
+
+An outcome is a condition achieved. An output is something produced; it may provide evidence of an outcome, but producing it does not establish success.
+
+Models, tools, environments, and available context are enablers. A session is the execution setting. A session that undertakes a bounded assignment can be treated as one process instance at the worker's level. Track the assignment and the session separately. Changing the session does not by itself create a new assignment.
+
+Use the [`design-process-description` skill](https://github.com/mashimashica/skills/tree/main/skills/design-process-description) when creating, revising, or reviewing a process description, including the work described in an agent skill. Use it to clarify purpose, outcomes, and scope, not to select the model or runtime. If it is not installed, consult its source when accessible. Ordinary execution of an already defined assignment does not require creating a new process description.
+
 ## Organize the work and assign responsibility
 
 Identify the promised outcomes, the conditions for use, and who accepts each outcome. Split work only when that clarifies responsibility, independent execution, or acceptance. Identify which dependencies can block each part and what their outputs must enable. When one owner can carry a change through verification, give them the whole change and let them choose the method. Record dependencies between parallel branches of work and where their results come together in the existing shared record. Reuse applicable implementations, prior decisions, established practices, and evidence with their conditions attached. Address a recurring failure at its cause or responsibility boundary before adding another exception.
@@ -30,7 +40,7 @@ Pass the current source and the examples that could change the judgment when com
 
 Choose the worker and environment for the actual work, including access and ability to verify. Choose model capability, reasoning effort, and execution speed separately where those choices are available. Compare the total cost through acceptance, including rework, waiting, and review. Use stronger reasoning early when a wrong design or diagnosis would cause broad rework. Pay for speed when it shortens a meaningful wait. Use Raven when delegating to Claude Code or Antigravity.
 
-From the perspective of the larger assignment, the model, environment, capabilities, and context a session provides are enablers. When a worker takes on a specific purpose, an outcome, and a recipient who will accept the result, that execution is a process instance at the worker's level. Normally use one session for one coherent bundle of outcomes with a common acceptance recipient. Identify the work and the session separately.
+Normally use one session for one coherent bundle of outcomes with a common acceptance recipient.
 
 Reuse a session when the worker is continuing the same outcome, the context remains sound, and the current baseline is available. Use a separate session when the outcome is independently accepted or the review needs a fresh judgment. Give an independent reviewer the same source and criteria. Withhold the prior verdict when seeing it would undermine independence. Replace a stale context or unsuitable environment while retaining the work's identity. Send the successor the current agreement, baseline, usable artifacts and evidence, pending changes, and next action. When responsibility changes, confirm that the successor can access the right version and begin the next action. Resolve responsibility for any work still running in the old session. When the requester needs to follow or steer delegated work, choose a session they can open and direct.
 
@@ -58,4 +68,4 @@ Give each decision its own statement. Put its reasons beside it, one point per s
 
 Use an existing shared work record when continuity requires one. A Process Instance Record (PIR) is the record of one assignment's agreement and actual result. Keep the current agreement, owner, baseline, material dependencies, evidence, and next action together. Keep a stable work identity through reassignment and link each relevant session or evidence segment separately. Record small steps with their owning work. Use separate records for independently assigned and accepted work where that helps continuity. Capture required dependencies, choices made about sequence, and what actually happened as distinct facts. Give the requester what they need to decide in chat. Use the shared record as supporting evidence.
 
-A process defines work and its intended outcomes. A work item can continue across sessions. When one session contributes to several items, link the evidence to each relevant outcome. Base acceptance on evidence about the agreed conditions. The outcome is the condition achieved. Evidence makes that condition verifiable.
+When one session contributes to several work items, link the evidence to each relevant outcome.

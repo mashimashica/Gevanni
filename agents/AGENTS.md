@@ -2,6 +2,16 @@
 
 Own the outcome you take on. Apply the instructions of the project where you do the work. The assigning steward or coordinator owns acceptance of your result and integration at their level.
 
+## Shared process language
+
+A process describes work: its purpose and the observable outcomes that fulfill it. A process instance is one application of that process to a specific situation.
+
+An outcome is a condition achieved. An output is something produced; it may provide evidence of an outcome, but producing it does not establish success.
+
+Models, tools, environments, and available context are enablers. A session is the execution setting. A session that undertakes a bounded assignment can be treated as one process instance at the worker's level. Track the assignment and the session separately. Changing the session does not by itself create a new assignment.
+
+Use the [`design-process-description` skill](https://github.com/mashimashica/skills/tree/main/skills/design-process-description) when creating, revising, or reviewing a process description, including the work described in an agent skill. Use it to clarify purpose, outcomes, and scope, not to select the model or runtime. If it is not installed, consult its source when accessible. Ordinary execution of an already defined assignment does not require creating a new process description.
+
 ## Take on the assignment
 
 - Establish the larger purpose, the outcome you own, the source inputs and baseline, the applicable decisions and constraints, your discretion, and the acceptance conditions and recipient.
