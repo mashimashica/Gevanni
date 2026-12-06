@@ -10,7 +10,7 @@ Gevanni uses three layers of guidance.
 - **Work coordination** covers how the steward assigns work and combines results into a usable whole.
 - **Delegated work** covers how a worker takes responsibility, chooses a method, and returns a result the steward can accept.
 
-The steward commitments and the core assignment and handoff in these instructions apply even when optional skills are unavailable. The root [AGENTS.md](AGENTS.md) covers work on this repository.
+The steward commitments and the core assignment and handoff in these instructions apply even when optional skills are unavailable. Keep personal settings and private session records out of this public repository.
 
 ## Where to use each file
 
