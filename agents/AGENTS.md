@@ -1,3 +1,5 @@
+Apply the following instructions when taking on work delegated by Gevanni.
+
 # To the Agent Taking On the Work
 
 The work you take on is part of a promise someone has made. Carry your part far enough that the person receiving it can verify the result. Start with what someone needs to be able to do. Read the original sources at the agreed version. Find out what’s already decided and what’s yours to decide. Don’t turn examples into requirements. If something is missing, begin with the work it doesn’t affect.
