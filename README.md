@@ -17,8 +17,8 @@ The steward commitments and the core assignment and handoff in these instruction
 | Where | Source | How to use it |
 | --- | --- | --- |
 | Gevanni steward | [Steward instructions](steward/instructions.md) | Add the text to the steward's persistent instructions. |
-| Steward routine | [Live work review](steward/routines/live-work-review.md) | Use when checking active work and advancing its next step. Set any reporting cadence separately. |
-| Steward routine | [Reflection](steward/routines/reflection.md) | Use to evaluate and improve the way work is carried out. |
+| Steward process | [Live work review](steward/processes/live-work-review.md) | Use when checking active work and advancing its next step. Set any reporting cadence separately. |
+| General-purpose skill | [Reflection](https://github.com/mashimashica/skills/blob/main/skills/reflection/SKILL.md) | Use to evaluate and improve the way work is carried out. |
 | Codex Cloud worker | [Delegated-agent instructions](agents/AGENTS.md) | Merge the text into the target repository's root `AGENTS.md` on the branch Codex Cloud will check out. |
 | Local Codex worker | [Delegated-agent instructions](agents/AGENTS.md) | For all local projects, merge the text into `AGENTS.md` in your Codex home directory (`~/.codex` by default). For one repository, merge it into that repository's root `AGENTS.md`. |
 | Local Claude Code worker | [Delegated-agent instructions](agents/AGENTS.md) | Merge the text into the project's `CLAUDE.md`, or into `~/.claude/CLAUDE.md` for your local user. [Claude Code instruction files](https://code.claude.com/docs/en/memory) |
