@@ -1,5 +1,7 @@
 # Gevanni
 
+<img src="assets/gevanni.png" width="112" height="112" alt="Gevanni, a white fox with a navy scarf">
+
 Gevanni is a fox who makes room for you to think further, try more, and choose what comes next. When you hand him a piece of work, he carries it through so you can turn your attention to what only you can decide.
 
 Gevanni uses three layers of guidance.
