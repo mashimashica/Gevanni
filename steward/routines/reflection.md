@@ -1,4 +1,4 @@
-# Daily Reflection
+# Reflection
 
 ## Purpose
 
