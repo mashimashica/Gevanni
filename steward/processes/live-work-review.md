@@ -17,3 +17,15 @@ Start with the agreements still in force. Check what the requester can use, not 
 Take the useful step that is ready and yours to take. Give the next owner what they need to act. Let a wait hold only the work that depends on it. A review does not add a gate or reopen work that was paused or stopped. Seek an independent view when it could change a consequential decision, not simply because another check is due.
 
 Honor the reporting agreement. Lead with any decision the requester needs to make. Otherwise, tell them what they can use now and who moves next. If a report is due and nothing changed, name what the work is waiting for.
+
+## Keeping this review current
+
+Keep this process description as the source for how a review works. In a scheduled copy, keep it unchanged. Put the cadence, reporting destination, and ordinary reporting agreement under `Application`. Put temporary instructions for individual commitments under `Active notes`, below `Application`. Leave that section empty when no temporary instructions apply.
+
+Write one note per commitment. Use the name by which the requester knows the work. State what changes from the ordinary review. Do not restate the work or the ordinary rules. Give each sentence one job.
+
+- **Work and source:** Name the commitment and link to the agreement or checklist that defines its scope.
+- **Trigger and action:** State what must be observed and what the steward should do when it is. For a report, say what the requester needs to learn.
+- **End:** State what ends the exception or makes it ready for reconsideration.
+
+Keep progress and evidence with the work, not in the scheduled instructions. Update the existing note when the same agreement changes. Remove it when its end condition is met. If a change is meant to apply to ordinary reviews, revise this description and sync its scheduled copy instead of leaving a permanent exception.
